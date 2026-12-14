@@ -1,0 +1,18 @@
+# IDE
+/.idea/
+*.iml
+.vscode/
+
+# secrets and local files
+.env
+*.log
+
+# build output
+target/
+node_modules/
+dist/
+
+# uploads and original photos
+uploads/
+posters_original/
+restaurant_originals/
