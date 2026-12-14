@@ -85,5 +85,5 @@ docker compose up --build        # wait until the backend log says seeding is fi
 docker compose exec redis redis-cli FLUSHALL
 python scripts/measure.py
 ```
-Use only the numbers the script prints.
+
 
