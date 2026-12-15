@@ -70,7 +70,7 @@ Search example: `GET /api/products?q=phone&categoryId=1&minPrice=100&maxPrice=90
 
 Payment example: `POST /api/orders/5/pay` with `{"method":"CARD","idempotencyKey":"abc-123"}` (add `"simulateFailure": true` to test a declined payment).
 
-## Performance and testing (fill in YOUR real numbers, with screenshots)
+## Performance and testing 
 
 ### 1. Seed data
 ```bash
@@ -88,13 +88,6 @@ mvn spring-boot:run -Dspring-boot.run.profiles=seed -Dspring-boot.run.arguments=
 ```bash
 mvn verify          # report: target/site/jacoco/index.html
 ```
-| Metric | My result | Evidence |
-|---|---|---|
-| Listing response time without cache | | |
-| Listing response time with Redis | | |
-| Orders accepted for 100 units of stock | | |
-| Test count / coverage | | |
-| Number of REST endpoints (Swagger) | | |
 
 ## Added in the second round
 
